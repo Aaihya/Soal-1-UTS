@@ -1,0 +1,141 @@
+.text-justify {
+    text-align: justify;
+}
+  .hover-effect {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+  }
+
+  .hover-effect:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px rgba(219, 39, 119, 0.5); 
+  }
+
+  .clicked {
+    transform: scale(1.15);
+    box-shadow: 0 0 35px rgba(255, 105, 180, 0.8);
+  }
+
+.hover-effect {
+  transition: all 0.4s ease-in-out;
+  border-radius: 50%; 
+}
+
+.hover-effect:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px 8px rgba(219, 39, 119, 0.8); 
+}
+
+.card-img-top {
+  width: 100%;
+  height: 220px;          
+  object-fit: cover;      
+  cursor: pointer;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  display: block;
+}
+
+.modal {
+  display: none;          
+  position: fixed;
+  inset: 0;              
+  z-index: 9999;
+  background: rgba(0,0,0,0.85);
+  align-items: center;    
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal[aria-hidden="false"] {
+  display: flex;
+}
+
+.modal-content {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  object-fit: contain;
+}
+
+.modal-close {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  background: transparent;
+  color: #fff;
+  border: none;
+  font-size: 36px;
+  cursor: pointer;
+  line-height: 1;
+  z-index: 10000;
+}
+
+.zoomable {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.zoomable:hover {
+  transform: scale(1.05);
+}
+
+#imageModal {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  inset: 0;
+  z-index: 1055;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+#imageModal img {
+  max-width: 80%;
+  max-height: 80vh;
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(255,255,255,0.4);
+}
+
+/* Tombol close */
+#imageModal span {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+#imageModal span:hover {
+  color: #db2777;
+}
+
+.modal-close {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.modal-close:hover {
+  color: #db2777;
+}
+
+.music-player {
+  transition: transform 0.3s ease;
+}
+
+.music-player:hover {
+  transform: scale(1.03);
+}
+
+
+.playing {
+  animation: spin 3s linear infinite;
+}
